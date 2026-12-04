@@ -1346,44 +1346,7 @@
       },
       "firely-dotnet": {
         "outcome": {
-          "resourceType": "OperationOutcome",
-          "issue": [
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
-                  "valueInteger": 14
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
-                  "valueInteger": 2
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
-                  "valueString": "InvariantValidator"
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
-                  "valueString": "vsd-0"
-                }
-              ],
-              "severity": "warning",
-              "code": "invariant",
-              "details": {
-                "coding": [
-                  {
-                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
-                    "code": "1013"
-                  }
-                ],
-                "text": "Instance failed constraint vsd-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
-              },
-              "diagnostics": "ElementDefinition trace: Questionnaire.contained->ValueSet",
-              "expression": [
-                "Questionnaire.contained[0]"
-              ]
-            }
-          ]
+          "resourceType": "OperationOutcome"
         }
       }
     },
@@ -36013,41 +35976,6 @@
               "extension": [
                 {
                   "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
-                  "valueInteger": 1
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
-                  "valueInteger": 2
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
-                  "valueString": "InvariantValidator"
-                },
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
-                  "valueString": "cpb-0"
-                }
-              ],
-              "severity": "warning",
-              "code": "invariant",
-              "details": {
-                "coding": [
-                  {
-                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
-                    "code": "1013"
-                  }
-                ],
-                "text": "Instance failed constraint cpb-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
-              },
-              "diagnostics": "ElementDefinition trace: CapabilityStatement",
-              "expression": [
-                "CapabilityStatement"
-              ]
-            },
-            {
-              "extension": [
-                {
-                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
                   "valueInteger": 10
                 },
                 {
@@ -38985,6 +38913,41 @@
               "extension": [
                 {
                   "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 2
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Measure",
+              "expression": [
+                "Measure"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
                   "valueInteger": 74
                 },
                 {
@@ -39166,7 +39129,44 @@
       },
       "firely-dotnet": {
         "outcome": {
-          "resourceType": "OperationOutcome"
+          "resourceType": "OperationOutcome",
+          "issue": [
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 2
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Measure",
+              "expression": [
+                "Measure"
+              ]
+            }
+          ]
         }
       }
     },
@@ -39353,7 +39353,44 @@
       },
       "firely-dotnet": {
         "outcome": {
-          "resourceType": "OperationOutcome"
+          "resourceType": "OperationOutcome",
+          "issue": [
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 2
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Measure",
+              "expression": [
+                "Measure"
+              ]
+            }
+          ]
         }
       }
     },
@@ -40472,6 +40509,41 @@
               "extension": [
                 {
                   "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 13
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[0].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
                   "valueInteger": 114
                 },
                 {
@@ -40501,6 +40573,391 @@
               "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
               "expression": [
                 "Bundle.entry[1].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 215
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[2].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 316
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[3].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 417
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[4].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 518
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[5].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 619
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[6].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 720
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[7].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 821
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[8].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 922
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[9].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1023
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[10].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1124
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[11].resource[0]"
+              ]
+            },
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1225
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 20
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "mea-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint mea-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: Bundle.entry.resource->Measure",
+              "expression": [
+                "Bundle.entry[12].resource[0]"
               ]
             }
           ]
@@ -67709,6 +68166,41 @@
         "outcome": {
           "resourceType": "OperationOutcome",
           "issue": [
+            {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                  "valueInteger": 40
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                  "valueString": "InvariantValidator"
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+                  "valueString": "cpb-0"
+                }
+              ],
+              "severity": "warning",
+              "code": "invariant",
+              "details": {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                    "code": "1013"
+                  }
+                ],
+                "text": "Instance failed constraint cpb-0 \"Name should be usable as an identifier for the module by machine processing applications such as code generation\""
+              },
+              "diagnostics": "ElementDefinition trace: CapabilityStatement",
+              "expression": [
+                "CapabilityStatement"
+              ]
+            },
             {
               "extension": [
                 {

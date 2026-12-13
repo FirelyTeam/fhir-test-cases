@@ -77580,7 +77580,44 @@
         },
         "firely-dotnet": {
           "outcome": {
-            "resourceType": "OperationOutcome"
+            "resourceType": "OperationOutcome",
+            "issue": [
+              {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-authority",
+                    "valueUri": "http://hl7.org/fhir/test/StructureDefinition/Patient-profile-value-present"
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                    "valueInteger": 3
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                    "valueInteger": 4
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                    "valueString": "MustHaveValueValidator"
+                  }
+                ],
+                "severity": "error",
+                "code": "invalid",
+                "details": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                      "code": "1000"
+                    }
+                  ],
+                  "text": "The primitive must have a value: the profile does not allow the value to be replaced by an extension (mustHaveValue)."
+                },
+                "diagnostics": "ElementDefinition trace: Patient(http://hl7.org/fhir/test/StructureDefinition/Patient-profile-value-present).active",
+                "expression": [
+                  "Patient.active[0]"
+                ]
+              }
+            ]
           }
         }
       }
@@ -77723,6 +77760,41 @@
                 "diagnostics": "ElementDefinition trace: Patient(http://hl7.org/fhir/test/StructureDefinition/Patient-profile-value-alternative).active->boolean.extension->Extension(http://hl7.org/fhir/StructureDefinition/iso21090-nullFlavor).value",
                 "expression": [
                   "Patient.active[0].extension[0].value[0]"
+                ]
+              },
+              {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-authority",
+                    "valueUri": "http://hl7.org/fhir/test/StructureDefinition/Patient-profile-value-alternative"
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+                    "valueInteger": 3
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+                    "valueInteger": 4
+                  },
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+                    "valueString": "MustHaveValueValidator"
+                  }
+                ],
+                "severity": "error",
+                "code": "invalid",
+                "details": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/dotnet-api-operation-outcome",
+                      "code": "1000"
+                    }
+                  ],
+                  "text": "The primitive has no value, and none of the extensions allowed to replace it (valueAlternatives: http://hl7.org/fhir/StructureDefinition/data-absent-reason) is present."
+                },
+                "diagnostics": "ElementDefinition trace: Patient(http://hl7.org/fhir/test/StructureDefinition/Patient-profile-value-alternative).active",
+                "expression": [
+                  "Patient.active[0]"
                 ]
               }
             ]
